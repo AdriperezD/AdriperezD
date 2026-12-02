@@ -28,6 +28,6 @@ When I somehow manage to escape both my degree's workload and my boss's grip at 
 
 My latest one is [**Aeromedia**](https://github.com/AdriperezD/Aeromedia), an Android app that saves YouTube links and plays just the audio, wrapped in a Frutiger Aero look.
 
-*Spotify really is expensive, man.*
+*...Spotify really is expensive, man.*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=100&section=footer" width="100%" alt="" />
